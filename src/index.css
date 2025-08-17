@@ -1,0 +1,48 @@
+body{
+    background-color: black;
+    color:white;
+}
+
+body::-webkit-scrollbar{
+    display:none;
+}
+
+.mainDiv{
+    display:flex;
+    gap:50px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.img{
+    width:400px;
+    height:300px;
+    border:2px solid yellow;
+    border-radius: 10px;
+    transition: transform 0.5s ease-in 0.5s;
+}
+
+.img:hover{
+    transform: scale(1.1);
+}
+
+.buttonDiv{
+    display:flex;
+    gap:10px;
+    justify-content: center;
+    padding:20px;
+}
+
+button{
+    font-weight: 700  !important;
+}
+
+.searchDiv{
+     display:flex;
+     padding:40px;
+     justify-content: center;
+}
+
+.searchbar{
+    width:800px;
+}
